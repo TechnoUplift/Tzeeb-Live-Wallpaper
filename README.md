@@ -11,3 +11,5 @@ Get TzeebSetup.exe from the Releases page.
 
 ## Note
 The installer is not code-signed, so Windows SmartScreen may show a warning.
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6773ec23-3a3a-423c-bbcc-d30a806ab38d" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/169fd4e1-3991-4a67-868e-45a6d0a137a2" />
